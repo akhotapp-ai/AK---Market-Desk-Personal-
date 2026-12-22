@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:52:39.535637+00:00",
+ "updated": "2026-12-22T10:37:48.326161+00:00",
  "sectors": [
   {
    "name": "IT",
@@ -69,11 +69,11 @@
  "stocks": {
   "TCS": {
    "name": "TCS",
-   "price": NaN,
-   "prev": 2540.0,
+   "price": 2533.0,
+   "prev": 2513.7,
    "hi": 3269.78,
    "lo": 1955.62,
-   "move": 2.08,
+   "move": 2.06,
    "target": {
     "mean": 2420.27,
     "high": 3266.0,
@@ -87,22 +87,22 @@
      "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xa3lkaFFielNzaEh0c3oxTzdzMzV1MDk5TzFMYnoweVkwWG02cVBRTHZSUmM2Q1JpYVpsN2l2VmZwMFpwUzI5cm5WOUFHSGE1c2ZsRjRTWWl3MmlNOGdQUmdkSlZLUUxqRUctcGVsdDA?oc=5"
     },
     {
-     "t": "Tata Consultancy Services Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-     "l": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORnN4VzB3OXRpcnRraEFqVFY2UTFfZllnSkFUdEppVEc5SnpCbjJZbm9hRWFGMDlNam5BTVd2eHpSQ2luR0VMcVoyaWFCd2RCVHZOZVZxU0oyVDhTU2NnYldqZUVxS29ZY2hORFRTaTJ5YWczOUhnbG1xS0RjZ196N3BnYnFQZw?oc=5"
+     "t": "TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
+     "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHM4bGFIcFFCby13eGd0R2YyZW9GRmdrWm9uUDM0V2Fac1VPeDVCWHdQblMtc1lJSGRsRUtnazdnenA5Y0hZM1VJZlhOZjNQbDY0eUpmRnR4el9kbjlPLUQzekFmcU4wZ09qX2VvZWplMm9PN21XQ2NEX1pmTzBOVXZqYWY4NXpGeG1sbFdHYUE3UHUxOWNMM29xSjFwODVoaU1XbGVTVQ?oc=5"
     },
     {
-     "t": "TCS Share Price Rises Over 3% to ₹2,461 Today After Jumping Nearly 5% as Indian IT Stocks Rally - Kotak Neo",
-     "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZTdaLTdQZW9XN1JYeTBpalZwbHpXMVpvLWhsdmIwa0FDUF9mVUdFdExHTy1ic241ODNyandPRzRabVQwSlRQanBJWldpbzFuam5NOWRjanViaEtJcEpJbDRTZlFDbmEyWkdZZHAxcGluakJBSjlnR1lPNnpnSjlmTlFpTWlISmo2ME01d1pDb2JjZVpQRTZfTTF1THA0cW4wdTRtY2FlUWhHNlFrU3ZZX1FtamRxWXp0eXdndg?oc=5"
+     "t": "Tata Consultancy Services Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+     "l": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORnN4VzB3OXRpcnRraEFqVFY2UTFfZllnSkFUdEppVEc5SnpCbjJZbm9hRWFGMDlNam5BTVd2eHpSQ2luR0VMcVoyaWFCd2RCVHZOZVZxU0oyVDhTU2NnYldqZUVxS29ZY2hORFRTaTJ5YWczOUhnbG1xS0RjZ196N3BnYnFQZw?oc=5"
     }
    ]
   },
   "INFY": {
    "name": "Infosys",
-   "price": NaN,
-   "prev": 1098.9,
+   "price": 1118.1,
+   "prev": 1115.0,
    "hi": 1653.52,
    "lo": 958.44,
-   "move": 2.18,
+   "move": 2.16,
    "target": {
     "mean": 1193.85,
     "high": 1627.0,
@@ -112,26 +112,26 @@
    },
    "news": [
     {
-     "t": "Infosys Share Price - Live NSE: INFY Stock Price & Chart - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BbEJTdmZNbE5BN0ZRWWZpd2tZZnRCZWV0MFdhYW5nQ2NSSTgzUlI4TjVPaU5BV1FxQkpYUnFWa05Fb09uMkxlNDhUWVpvV2JLWGIxUmh3SUFKSzEwUHZpX1IyTVM?oc=5"
-    },
-    {
      "t": "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance UK",
      "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GOEV1amlGdG5lR3Y1YVgydHJWMTlvWGZqSWlWMlIxLV9JbE5XNV85VXo4bHUxaHZwc2FGUVpvNjV5TGNXQjZ5aTdmSlJkNHhMZVNCZDZn?oc=5"
     },
     {
-     "t": "Infosys Share Price Today, Infosys Stock Price Live NSE/BSE Updates - The Economic Times",
-     "l": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjlMN1ZPcF9lSVR3eVJPSjduVHNKbl84UkVRV1c1NnVYSXhsekJ3cTltNHJwVmtIRzlTMEZQajBRUkFEbE13MUw5YkdPaE1iQ2Z5c0NRRG1HWGJkdDcwZjBZTXZ3TnhFbHNQNVJiRVVsb1ZqdkxXUFhZdjRDNGVSOA?oc=5"
+     "t": "Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rules Weigh on IT Stocks - Kotak Neo",
+     "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObFlfRmlhdlU3YWp5b3VpQ2o0VjFNTWZkUW9WSURIUTZoaE8weDBYLWVxTllqOFBuU3dsY3FuMWlaaU5GYzRTYkRENjlEdnpTM1FQbjlHSFhUVVl4cHotMktMT3ltZnRCTEhxSGFpMUFfaUFpNW9UVzRrOU5Od2ZlckpUYUZDVVFQTjVoRTRqMGxXMnY3ZFc0cnJzeGhwWDNxNE9hVDY1TTZCdDRmWFdKdy1BVlIyS3EzTU9ydnduTQ?oc=5"
+    },
+    {
+     "t": "Infosys Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+     "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rR05jZUVyVklxT2lTU1ByOW9pdzlmcnVnV2hCMUpYeHBsYTVlMk5hQTZscXdiNmIzdzJ3UDEzSmdGNDRsQ2hjWmFfM2sxblRYdUN5RVhXc2VTamhnYzNaTXpJUER1bnZQWEhPVGE2NA?oc=5"
     }
    ]
   },
   "HCLTECH": {
    "name": "HCL Tech",
-   "price": NaN,
-   "prev": 1446.1,
+   "price": 1443.1,
+   "prev": 1451.7,
    "hi": 1713.75,
    "lo": 1010.59,
-   "move": 2.34,
+   "move": 2.31,
    "target": {
     "mean": 1306.77,
     "high": 1650.0,
@@ -141,23 +141,23 @@
    },
    "news": [
     {
-     "t": "HCL Technologies Share Price - Live NSE: HCLTECH Stock Price & Chart - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VakFpRExUYldXMkNsOENVSHQ2NUIyNDhRZklKbjVtZGJBMzFsSXpfRGJyVzdQWkxCb0oyYnZIMTRBblBmZl9WRmlRVTZ3Qm8tR1dJS21pQkl6WGpWOWJ0dllEMVpKZEJTaE8w?oc=5"
-    },
-    {
      "t": "HCL Technologies Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
      "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aZXdPNF8tU050ZVk5cnMtNnJrRGdKQl82bGRyQXlNNEkxM1R3eHRucnlTdGJmMVhxc3Q4RGs5ZjNsakFwbHRNUTRxWXo2emgwVFZ4WFlfeEphQ1NKYndlc0hFMGtCdEd1VWZzbFBpT0ZoZmtoMERGQkFGV2VNX1U?oc=5"
     },
     {
-     "t": "HCL Technologies Limited (HCLTECH.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96THNSRDNGNXYyRlhWbldxMkpoMy1OYmlxakpKRGVJN21VeGVvdnhpUy1XVWd3WGF5NUc0cTVhR0c3UzhZY01xYk9Ua2pheW5IbjlZbnpVS1Jodw?oc=5"
+     "t": "HCL Technologies Files BRSR, Schedules 34th AGM on August 12, 2026 - scanx.trade",
+     "l": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYXF3bU1DSTNNMlR6VEk5TDIyNVdHYUhxVndQRVNBVVB2ZTBWT3k3bmNKZGQtbVRBOGVKRXdWTWF2aDJRNzZ4R3R2czJaSlZFWU5oMHBOQi13MGJMOVFOWU9rMXk2ZmJISXk3bFJ5bENRamN4WXU5MUlXNTFVMG51cnQxVFRNNEJrNGI2VjNuVkRiazU4V0xTdENfdjk4M1BQRDFnX0NUMmpaS00tWng3SGVrRFZXdktGcXNDYzlWN2tqRnh2X1pxSVhXV0c5X3Y4VUtnbk9DTmY4aWpT?oc=5"
+    },
+    {
+     "t": "HCL Tech Q2 Results FY27: October 12 Date, Earnings Call At 7:30 PM, Dividend History And Share Price Trend - Kotak Neo",
+     "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KSUVQRG5vZUY2bWlrR01qYUlmdE5aNWVtSkFuLXhScC1qS2c1bFdhTHJIckVEM3Bjd1RPUG1NM0hqRzdiR1kzUHlyVW9lQm1qNlh3QzVZMnA1OUdpNGNZUk5EVTdYTGpUNnFVQXpfdw?oc=5"
     }
    ]
   },
   "HDFCBANK": {
    "name": "HDFC Bank",
-   "price": NaN,
-   "prev": 876.45,
+   "price": 864.7,
+   "prev": 868.45,
    "hi": 990.03,
    "lo": 669.2,
    "move": 1.57,
@@ -170,23 +170,23 @@
    },
    "news": [
     {
+     "t": "HDFC Bank share price: stock slips 0.32%, remains 14% below 52-week high - BusinessLine",
+     "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0p2bDJ5LUZpSnVZV0hSQno4cWFaYlR0RXppZTZYUDlJWWJ4eUZteUJKLTRVdFBMdTJBYllBSjVRalltbUdORXQtbTMwS1JlNFRmSUhHRkVDOXdKMnVLOHJGWFQweDdHRVRZZEc0ZkwwTHJWeEdnRzd1VHJpX0tEd0M0Zzl6bGJNR2lMM1RuQlFVdWhvcXlUTVktVGxfaGZ6NGt1TDFEZWlxWG9hOVp1YUZnMlLSAbsBQVVfeXFMT1htTTYtSW5UZ21yYnViQXViRHhtYWlUT1ZKQ2Y1RmFSMXUxTi1QYU5hYlJHdnQ5QVh0MVI0RXUzY2lWVzlYWHBNT3d6T0lHSFhsOVdHWWx6dEFqU04zdmwwWTAwZm9pUUpWdTV4UWt1aWd3OEtacEI0QzBIdUd3YW9pQTB2NkVYY2wtRUlnU2hKNDc5RC1CaWdXZ2xWVXNQUGo4Ym54Qi1zNGxodFZuQ244Nm9GajFpaWpCdw?oc=5"
+    },
+    {
+     "t": "HDFC Bank to announce Q3 results on this date. Should you buy the stock after a 13% drop in 2026? - The Economic Times",
+     "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPay1yWVc2WW9Mci1NeTdNbTVVaXNfVkp4LVRPc09FdlV3aWtwQTk5ZnRTTzhZNFBSaWd4ZGdsdlhrMVVjdkl1T0NTQV9HeHFqbWtKNmZqR0h1VjdLeXVrQnpuc1dBWEx0MFBpQk9GUmI1cEJRbElDZVNQUlVpLVJvS1N2ZFBVUC1xcm1WOGkxWGdIeENmZjZvenpqTEdfd3BBanpoR01md0dwb0FoNlZwOHBYd1RsVEFxdTFJX1JSVG9RV0p3TDd6WVRRVERSdFBsQzZELU1rT08tZE96WVBvSWx0b1EtLWs3MkFfbV95Tk5JVHFWY3JIZURRbFTSAYICQVVfeXFMUHZQVmNjNkp5Ukx3RmxORHZ2YVo2SFNlcDBvbkYxbk9xR2JMekJFNGZvU2FkakluZHdTNW1EV01oNm9SQkpmV3FEX0E3d1BRekVicGNOTDdpRmtFUXlEN19ZOVRad09ULWZuSGhqUFFHR0lNZXJqSWdwX2hlRUlJR0VqX1lUMUNEYS16VmVxRWlKcng0NUxOd2VQRDQ2Z0g5YXRqcjVNOVFrYWdJSXQ1QnVvcG0zREpXNmNvdl9GT3ZhdnJXWmNCeUFTR3Vtek41ZDZMWXdIcGVvRTdCQVRjcllTQ0FSdjFtYWJYSW1WQWlldlZ0YWp3MFlESFp4UUJRMTJn?oc=5"
+    },
+    {
      "t": "HDFC Bank Corporate Actions: Latest Updates & Details - Kotak Neo",
      "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjcmZEREszYmRaa25NcExPeG9tUko5Y3A2VV9BS0pTa1V5V01VU0cyYTF3T3pnYmZJV1luWVU2dmRfTDVNQVUyaTdXWGhnX2JUZ3RmS2hMdFljOHRYbzlpeXVaaGg2Y0JYU0ZfbW1Qdm0wTUpMTEJRNW9rN28?oc=5"
-    },
-    {
-     "t": "HDFC Bank Ltd. Share Price Today - HDFC Bank Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-     "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BTGxHaFJEVVNGVEU4ZGhmNkIxZDV1R0YySnVDRV9qX3BwQnZiRG1qVU1hTU4xTktkVW9uRHJFMUY1bTNUQ19NQUJKalFIRkhDR3V1bmRwaDR3WFluX29yekhEVTNZN3dsYUFxMUp2dDlSLUNEeGpBSXhOSQ?oc=5"
-    },
-    {
-     "t": "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-     "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xVWhRc1lydXNhZjJSREw0VlJKSTRIbUxQejRMLXlrbDFla2F6azZJd1l5eUUyM3hYaVlLT1hvNjdlMU5rVWQzUTh3azUzaF9nUlNMSjk5MTBrN3pyVXgwaEpScnR4RU02SDVXVGs3Tm9QQQ?oc=5"
     }
    ]
   },
   "ICICIBANK": {
    "name": "ICICI Bank",
-   "price": NaN,
-   "prev": 1636.3,
+   "price": 1620.0,
+   "prev": 1624.4,
    "hi": 1685.1,
    "lo": 1177.67,
    "move": 1.76,
@@ -203,22 +203,22 @@
      "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EVVRSQlplSWZyOFo3czdOblYtX2JISDdXVDk0S3F6OVh4TnlTTEtHX3VmV0l3djlZb2JrZ0tMSXdmOWpBSWZPVzlSbGd6OGRRUllzeTJJZTNHTnNz?oc=5"
     },
     {
-     "t": "ICICIBANK Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
-     "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONEYzUk9TSUNhTVVVRDBlZTdmWWJ3YkZHZVdrd2FCSlJKaEkzS3pRSm8yeFBoOGVOZ2dvUGFqQnB6ajVJNDNZTVpPQ1pDNW1ONWRQS1JVRFYyQmJDX2Y0b1c3VndfdkwtTEJDYnZTcTdwb1pRTkR6NWdfVHhsdEJ4ZWRrdDQ0RjM0SUY1VA?oc=5"
+     "t": "ICICI Bank Corporate Actions: Latest Updates & Details - Kotak Neo",
+     "l": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rYVNBVDY0d0RFalltb25XLVEta1VWSzBQeXhWcm44eEJGTjFZa3psRDNrYTVIWDlwLTRBc2Z5T3lXUzFSei00dDA5R0c3bTI1T2V1MHV4T2FLSnBvWnMzWURlT0NVZi12Y2J2eUxmTlA0VkFWbTRnaXVBQ3lEUQ?oc=5"
     },
     {
-     "t": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE India",
-     "l": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5"
+     "t": "ICICI Bank extends rally, soars 10% in 4 days; market cap nears ₹11 trn - Business Standard",
+     "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSmlYWHhPZXVzNy1JcHhOY3VMcm5TWUMwSktab2FZbjM1UDAtQVRKNTRVQ3RDblliSU82bnJvSUQ1Y0ViWWxXLTktSXBjaGZ6VW1wekRfV2FqTHhEdVRnTHYxWm4tM3VFb09jamprOUw4bG85WDVXUGhxOExham5qM0VVdUFPSEVkV1h6emFHaTNOMl8wemh1bFhoWTdzd0pIdXpwYW5SRnVDYVVVbTIxUEdIVDFWelZyNFJTRTJMcWdSN0NVLWQ0WElUbXJRdGvSAdQBQVVfeXFMTTV5QTByQ0tGQWdndkNubTdTQ3h4RS0xbzRfZTA1a2JlOFVJZTVNOXNVQzcwamk5RVlvUFNMLVlzdUdRMDBXUUF3d1RTYTNMWE13cHNibWx1VHVyMHJiZmNvZ29XRGVycWdRX3RTdTlTRXpLd1U5ZXpWX1dvZDZmdEQ4cWdqbnBGVTZuVzZEWERVeEtjdWEtWFR6a1V6ZkRxNy0wbWl0Tkh1QXZHdUhJbTl6VnU1RGhXZGJoRlExOXVzVi1vUmVvdjM2aEFZRmRqa2ljaUI?oc=5"
     }
    ]
   },
   "SBIN": {
    "name": "SBI",
-   "price": NaN,
-   "prev": 1112.0,
+   "price": 1086.2,
+   "prev": 1083.0,
    "hi": 1212.84,
    "lo": 933.9,
-   "move": 1.55,
+   "move": 1.58,
    "target": {
     "mean": 1236.72,
     "high": 1350.0,
@@ -228,26 +228,26 @@
    },
    "news": [
     {
-     "t": "SBI FUNDS MANAGEMENT LTD Share Price - Live NSE: SBIFUNDS Stock Price & Chart - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR3N0X3ZRWmNrR0l0TFpyRkl1R1JfamY0Y1VkdnBsQmxIRWtjNWxPWlhhVElkY01BdlhmNnZNcktvRWdZMmtReWNVTTFmOVotUXp0QkxyTTBjN2gyWTdTVWh1bmtyMU9oMF9OYlpIZUg?oc=5"
+     "t": "SBI Share Price - Live NSE: SBIN Stock Price & Chart - Upstox",
+     "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPa0lHTFVCTVBxWVRmVXR6cE5FMDhDc25ublZmbVllcFgyMU0wZF9NZmdZQWVjQmJrd0tPSFN2OUdVRnpfVVBWdDFCMmRPSkZFc1R4cFIyOGdMSmdtNThoam1zNGN6WnFKbGc?oc=5"
     },
     {
      "t": "SBIN Share Price Today - State Bank of India on NSE/BSE - scanx.trade",
      "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aWHZ5LXcwV0pmVF9BUW1zdktZM3FabWptN3l2d0RpdXhfSm85ZGhJTWY1T0dOSnFCVjFFc05OcDNTOWo2YUpOR2tNZmdJYzRkQmVXaWNtWm53bUdvSTlVWA?oc=5"
     },
     {
-     "t": "SBI Funds Management Ltd Share Price Today,, SBIFUNDS Share Price NSE, BSE - Business Today",
-     "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYTZGNzdGdjdxbTJVa3pwV0VpQlViVG1aWkR6TnExY3Z0NFE1cFlQTWR3Nld5UVJaVThaOUtOcDlXa3JqSUdhWDhtRnNFNEl1X2c5aGN0RHBIQU1idDEzMjVReGl5c2JjQ1FrRHV3OFM4bHMtRlBMTGw2WW05WWFRamxhR2NWQ1U5a2wzdWV6dmJRUQ?oc=5"
+     "t": "SBI FUNDS MANAGEMENT LTD Share Price - Live NSE: SBIFUNDS Stock Price & Chart - Upstox",
+     "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR3N0X3ZRWmNrR0l0TFpyRkl1R1JfamY0Y1VkdnBsQmxIRWtjNWxPWlhhVElkY01BdlhmNnZNcktvRWdZMmtReWNVTTFmOVotUXp0QkxyTTBjN2gyWTdTVWh1bmtyMU9oMF9OYlpIZUg?oc=5"
     }
    ]
   },
   "ONGC": {
    "name": "ONGC",
-   "price": NaN,
-   "prev": 217.0,
+   "price": 217.04,
+   "prev": 216.87,
    "hi": 295.76,
    "lo": 211.08,
-   "move": 1.15,
+   "move": 1.14,
    "target": {
     "mean": 287.07,
     "high": 405.0,
@@ -257,26 +257,26 @@
    },
    "news": [
     {
-     "t": "ONGC Share Price - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BZndBbkF4cmU5QWRoemVsNXU2dlh6bW5yZXd6bTYyUkNFVUdTWUs1ZkV0ekhaUzl1dlpqRi1PZWlXY0VmNnV5eFUyVDlXWEFNSGNXR256NjVCZ3Zlakt5c2RVTzVBS2RfZE9Sa1Z5SC0?oc=5"
+     "t": "Jindal Drilling Share Price Surges Up to 16% After Securing Two Offshore Drilling Contracts From ONGC - Kotak Neo",
+     "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTHl5ckhfak94NXBDZ2pjSDRnQnBFTEwxRmhGWjVTZDc3LWNKbjlLZ2NJeUNvblBJcGlHZ3N3czQwak1GbGpGLThrUWpmcjQzNlUxM3JvZXBVVXNUNTRGZDRoZkRXUVFoSVN0c2wwOUJMakJLTHpSbUg0UVhBZHZPNDNLVktNSGdpb3VJMGwwNlVsaloyb2tZUHZFamNRRHo5Smk3di1RR19WMzZleXU5SDlNdURnUkxHYnBVd1dHeERJeXpl?oc=5"
     },
     {
-     "t": "Oil & Natural Gas Corpn Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-     "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0VYb2FfREt0aWFxNDd4MXFxT2JHV0JrRmg1X2wzX3ZxamhCSmFEVkVkT2hOelZzLUk0UVRRTmFJaXg4YmZlenRfanFyTjBrOUdLaVJCRWJWMmRpcTh4NEtCNnBTS0JTb2NHS0tyLS1PX0ZUN1dPcGdBdmpsZUJPU3U4a291RzRzWXc?oc=5"
+     "t": "ONGC Forecast — Price Target — Prediction for 2027 - TradingView",
+     "l": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pT2NvbkM2NWE5ajRTbk5MYzZ0V2lHNThDZlBxSUVjU1ExLUREbmg1QlhiT1Q5NmFLdVFPNzR0X1BFSVhsaGVGdVMzcldCYUZPaUR1N05TT2JIWVFjdjlCWnJDVnl1ZW5MdERaZXZFM2JlMlBfLXc?oc=5"
     },
     {
-     "t": "ONGC shares today: Stock rises after Sunil Kumar’s appointment as new chairman - BusinessLine",
-     "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb2dYejVEQ25WOE0xalVMWlJUc3pjaksxQnVYUklVcDlMOFNmeXlTNk5OYWNPalkzMTZkS2NTZWdSUnI3U2M0akdrMjduUFNvZE9CelRIdDExWGJsaFRwNW94czRrYVJHY1hxMVUyQUV2eGpGUTBfU25aUUk5NUl1dkptYm1kUXBuRVVCVjJUU0xjdE9nN0tHQ2d6YTE3Zjl1RFpxQk80bWo3aG9kbzVQM2pTYTNNR25LbzRQWTFBMNIBxgFBVV95cUxOYmlBSVNTX3hPNjZIanM5NjNUXzBmLVdsVS1ZU3VrTklyR0t4WTZkMk42OWp4YkdGUFBtdE1yZm9TZFBxTGhNWjRCbnphNjdQQ2JEY240M2Nhek5mRjBwNXd2dFJMTnhMYVdha0FDN3pUN0I0LVRMTVRNa1hZRzBySTBXV25QMHg0cS1kZTA2RzlVNnNXMEswYzZDZWVFYllVNlFiVktJbDZOZkZpNDJFXzRjQnkxc3pkUEpBZER6YWlHRWEtX0E?oc=5"
+     "t": "Oil and Natural Gas (NSEI:ONGC) Stock Forecast & Analyst Predictions - Simply Wall St",
+     "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY0I0cDhkb1gwSWtTektjTVBPT1VJbE0zbFVWdUZrMUlia2c0V2lUeURyS0ZNZDNXWG1wZ1NDSndUanFvNkZkSGlTcko4bDFmY1Voc1prSTczOWNtTnRqZ1puNm5WYzd2NVNteEZzYnpOM3YwSjRkZV82V1RPTTd4dXVMdU4tc2JN?oc=5"
     }
    ]
   },
   "OIL": {
    "name": "Oil India",
-   "price": NaN,
-   "prev": 431.5,
+   "price": 415.5,
+   "prev": 425.5,
    "hi": 521.45,
    "lo": 387.95,
-   "move": 1.41,
+   "move": 1.43,
    "target": {
     "mean": 528.62,
     "high": 604.0,
@@ -286,26 +286,26 @@
    },
    "news": [
     {
+     "t": "Oil India Share Price - Live NSE: OIL Stock Price & Chart - Upstox",
+     "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14Z3lSajZaMzRXUU83Q0xseEQyVGN5QnBPaDRSSTVJd25IVXNIUDQxSUZQR0tGMG5mdV9IVGJWWldsSHFlV0didDFfVkJwUmJzRnV3Ul96TC14RU1jVXlsRUdn?oc=5"
+    },
+    {
+     "t": "Indian shares extend losses as investors book profits, oil stays above $90 - Reuters",
+     "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw?oc=5"
+    },
+    {
      "t": "List of Oil & Gas Stocks in India (2026) - INDmoney",
      "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81VFpQTnBGb1l4dTFnMTJSWHJGTXlBVmxFU0tQSzJHX3k2QzUwYXlQRUpZYmE5TXNsamd4QXFrOXlMVzBvYnk1Y0JCZkZoTnQyUlhsblRFR184SVU?oc=5"
-    },
-    {
-     "t": "Indian Oil Share Price - Live NSE: IOC Stock Price & Chart - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZVNnY0dLam9NNTc3Y2MwNzgwVEV4Mmo0V3lpcHp6MXFqT1l6UGlLNWR3dFZCeVRIVjI2bm5lMmdWQ3pfbkcyckx0Tkh5elZhd2dkQVN5NEhTRWswVmliengyU1hYRjZudUE?oc=5"
-    },
-    {
-     "t": "Financials, IT stocks lead Indian shares lower - Reuters",
-     "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3hacTNQRlIxNW8wSldrUUdOVTZPYmNOY2VuNTZrMG9SdENlQ0VNMDNDNWhQR1hLUE94WC1nUGZ3eEhRMy1TRUJDeE9YTUNBWlo0RXZGOTRXaDI2ZzZMd3E2VGU2X29pTVJYRGJ0UDVFZUVfM0w5S09oRHRnZUFwMDFleXdGNnhwZ1V2LUpJbERnX1Z1OVVXNzNsQk92aEsybDlPMjFrMXpnRWZvZjB6T1Fn?oc=5"
     }
    ]
   },
   "BPCL": {
    "name": "BPCL",
-   "price": NaN,
-   "prev": 297.2,
+   "price": 296.05,
+   "prev": 297.0,
    "hi": 391.65,
    "lo": 266.6,
-   "move": 1.73,
+   "move": 1.72,
    "target": {
     "mean": 334.9,
     "high": 457.0,
@@ -330,11 +330,11 @@
   },
   "IOC": {
    "name": "IOC",
-   "price": NaN,
-   "prev": 145.0,
+   "price": 145.09,
+   "prev": 144.0,
    "hi": 184.96,
    "lo": 124.92,
-   "move": 1.56,
+   "move": 1.55,
    "target": {
     "mean": 159.5,
     "high": 235.0,
@@ -344,8 +344,8 @@
    },
    "news": [
     {
-     "t": "Indian Oil Share Price - Live NSE: IOC Stock Price & Chart - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZVNnY0dLam9NNTc3Y2MwNzgwVEV4Mmo0V3lpcHp6MXFqT1l6UGlLNWR3dFZCeVRIVjI2bm5lMmdWQ3pfbkcyckx0Tkh5elZhd2dkQVN5NEhTRWswVmliengyU1hYRjZudUE?oc=5"
+     "t": "Indian Oil (NSEI:IOC) Stock Forecast & Analyst Predictions - Simply Wall St",
+     "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JWDc2RElvekJLRlBkVnlIbTVoRVRmVnFwcm1Jelg1ZE1LX1BwMWUxZG9XbS1CMmNuNTFVa0g2NHV5dWZmNTlkdjNkenBCWVhjTHZIQV9McGpYeHkzd3VOc2llZl9MRGxNVzVIUHl6N0F2STR1NWJoQVljaw?oc=5"
     },
     {
      "t": "IOC Share Price Rises Over 2% Intraday as Crude Oil Extends Losses for Fourth Day, Brent Slips Below $90 - Kotak Neo",
@@ -359,11 +359,11 @@
   },
   "ASIANPAINT": {
    "name": "Asian Paints",
-   "price": NaN,
-   "prev": 2536.7,
+   "price": 2485.0,
+   "prev": 2550.0,
    "hi": 2882.62,
    "lo": 2091.86,
-   "move": 1.48,
+   "move": 1.51,
    "target": {
     "mean": 2764.94,
     "high": 3300.0,
@@ -388,11 +388,11 @@
   },
   "INDIGO": {
    "name": "IndiGo",
-   "price": NaN,
-   "prev": 5582.0,
+   "price": 5473.0,
+   "prev": 5545.0,
    "hi": 5822.0,
    "lo": 3895.2,
-   "move": 1.83,
+   "move": 1.82,
    "target": {
     "mean": 5690.52,
     "high": 6700.0,
@@ -406,22 +406,22 @@
      "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjamxKNHRzV3pMT2NjN2IxVlE3SmI1Rk56SEczNl92RXJ2Z1JQSVZuVzMwdW93MjJUU1JSbHVsUG1oeVBOMFUzOEdRdVQyYU9YV2Q5UFVVYjhIUTlVWGJVUFR6MmNZR3dnLUNRb0JXNA?oc=5"
     },
     {
-     "t": "Buy BSE, NSE and MCX on dips; hold IndiGo, says Chola Securities - CNBC TV18",
-     "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV0tuTG5MUm5OSFVSNThmNURob1MtQkFQYzc2dEJQMHVfaFJnWjRxNEFtSG9CZnZfenFRUGhhdC1YejRaTHlnczZNMGF4UGo4U004T09mSWFjTmFIdFM0NmVCY1YySk1fVUhBMUxoVldjYVEwOHlMdVl6bkZ5aEhiNmJ6TVpOa0ZRZFBhbFo2Y1ZpNDlhWFZKTk1nVkFXdXVyOE5CMXpXbGw3Zko4MDNuYmtJdlBacXpQci01UUFYaTNhRW9paGpMdTQzcU45Z9IB0wFBVV95cUxNS1hIbnF5N0s1cmhXUWpSUk5tZGJIaVo3ZFFrcUl6c1RuaEJZb0RwNk4tU1pyQ2RuNmZTc2x2R3oyRjVNWUlVZF9sU016Y2FzUTFLWnVZMnlnX2tpcEI4dVhVcGJFQTY4X3dwZl9rSWd2M3hDMXVmMm5ERjBtZllHY2VPQ3UydGFucFhQVDFkamMzMF9rbWRPZjJsV2ZVRTFsVEJfMDVUeUhaZEY2WDFrWVRrRk5Hb280alo2OVlLdnktcUF5Q2NIYWVoRFlhREdLZUhj?oc=5"
-    },
-    {
      "t": "Stocks in news: NSE, IndiGo, Bank of Maharashtra and Zen Tech - The Economic Times",
      "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVJmTkJmdTY0YTZLNkU4czlWMTNCM09MMmotQlcyWVhxVHZwQkhiQVRwMFNfc2JORU1PLWp4QUFQU3UxakwzdzRhUzJMNC13bWdrMXZSQ3F6SjhpRnZwaXk4cHNMS1BBYzU5Q0VDVjJaVlo3eFRBRU1KdnQxYUk4eFBvUVZ6RHVFd0VYU0pJdUF2RWpFMFJLWlp2UDFnT25vYU9Rak56cWFVNUFFXzVuWjhGbFNURzEwbDVFSUJJSktMSjFSUjVuaXN0Yl_SAdIBQVVfeXFMTWN2WWEzWEk3MVFvc0tOT3p4SFhHX0ZvbkdRTkRqTDBHYXZRT3NpTE5EcjdEUF9iQTk5RF9SeDVjMVFYQm8zRnlTa3Y3V1JPeXhjNjBpOGJGSlJhLVMwdHphclpuMGR3YUdCblhERmJkbENJZVNBSVF6dmdzS2JKVVkwM2tLTlRVMlJaaVhSaGJRQ0QxcHRNMnkwWHV1VFhRaG5NZGViaVBKZ1o3X05jWnFDczdudmxKa1pfVFJYaDRYVmJ1Y3h3NDFjWjlzV0lNR0Jn?oc=5"
+    },
+    {
+     "t": "Buy BSE, NSE and MCX on dips; hold IndiGo, says Chola Securities - CNBC TV18",
+     "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV0tuTG5MUm5OSFVSNThmNURob1MtQkFQYzc2dEJQMHVfaFJnWjRxNEFtSG9CZnZfenFRUGhhdC1YejRaTHlnczZNMGF4UGo4U004T09mSWFjTmFIdFM0NmVCY1YySk1fVUhBMUxoVldjYVEwOHlMdVl6bkZ5aEhiNmJ6TVpOa0ZRZFBhbFo2Y1ZpNDlhWFZKTk1nVkFXdXVyOE5CMXpXbGw3Zko4MDNuYmtJdlBacXpQci01UUFYaTNhRW9paGpMdTQzcU45Z9IB0wFBVV95cUxNS1hIbnF5N0s1cmhXUWpSUk5tZGJIaVo3ZFFrcUl6c1RuaEJZb0RwNk4tU1pyQ2RuNmZTc2x2R3oyRjVNWUlVZF9sU016Y2FzUTFLWnVZMnlnX2tpcEI4dVhVcGJFQTY4X3dwZl9rSWd2M3hDMXVmMm5ERjBtZllHY2VPQ3UydGFucFhQVDFkamMzMF9rbWRPZjJsV2ZVRTFsVEJfMDVUeUhaZEY2WDFrWVRrRk5Hb280alo2OVlLdnktcUF5Q2NIYWVoRFlhREdLZUhj?oc=5"
     }
    ]
   },
   "TATASTEEL": {
    "name": "Tata Steel",
-   "price": NaN,
-   "prev": 163.04,
+   "price": 159.6,
+   "prev": 160.91,
    "hi": 219.87,
    "lo": 156.7,
-   "move": 1.93,
+   "move": 1.87,
    "target": {
     "mean": 202.89,
     "high": 255.0,
@@ -435,8 +435,8 @@
      "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LRXJEU2pOS05Zc1RWQTRTNXNFT19YSXA3NG5Fek51VUNvMGpoNG9vNW9jem5MUTd5dEJITmJqLUtmcnhaZnRsbEVlTEt0YTdWM1IxbUFiMmZIVDUteE8zNmNpMTR6ai1L?oc=5"
     },
     {
-     "t": "APL Apollo Tubes Falls 22%, Tata Steel Slumps 10% After Business Restructuring - Kotak Neo",
-     "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRXhPcnI2SkNEZnhZX3EyMnVNcWtlamw1MjRXN2dQdlVhS0U0VHRIbW0yakpTMEVvR2NhQmVyUGN0STlZRFRmb1c1Z1ZaSTZkTFYyVTlGWEtQYmxpNmdTU0ROUnFTOVVOaHRtUFY5TGxWNDlTeEtKNU1vWVhTTmFHTFBFQk9vc25ib0ZxMEdfNjZqX2M0RlJLNDBDSUlMdVIyWE1LQjRTdkJVYlB2VUV3cUhn?oc=5"
+     "t": "Tata Steel APL Apollo Open Offer: 26% Stake Acquisition at ₹2,301.40 per Share to Begin on 15 January 2027 - Kotak Neo",
+     "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb0N1dFZXei1WV2VseEtqSlZuWDVtaUJyTE02ajFiWlIwSjV1RVFiU2lya2NaS001MUdwdGFHUGJob3dXTloySV9tbWVSX29xRl80eDRjcWhrbUVOcHg1b2h3UWhudjkyOElmMHN1VEl6UlNfWUlSTGlJZHgzRko4cWhmZU5yanFHTUpiQXlxMWZBTVc2M09UTHFvMVU4MVF2Q09FMGRacndzdmhZNHpjRjVwQjJBZ0dDcXdFUXo2RzN4cWpfMGtFMVU3aUxRaUZ3M2xFa0lYSWRnU0dCMlNtMlFn?oc=5"
     },
     {
      "t": "Why Tata Steel and APL Apollo Tubes shares will remain in focus on Monday? Check targets, key levels - Livemint",
@@ -446,11 +446,11 @@
   },
   "HINDALCO": {
    "name": "Hindalco",
-   "price": NaN,
-   "prev": 925.6,
+   "price": 921.5,
+   "prev": 920.0,
    "hi": 1169.9,
    "lo": 831.61,
-   "move": 1.61,
+   "move": 1.54,
    "target": {
     "mean": 1110.4,
     "high": 1350.0,
@@ -458,28 +458,15 @@
     "n": 30,
     "rating": "buy"
    },
-   "news": [
-    {
-     "t": "Hindalco Industries Share Price - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LanFkeG95aGdQRGNtS2RLWTRfUkx0VnFNNmVIQ0pXWXFXUGZXcXFkYnF5YUhfS1hCNnR0QmhhazlPYmowNmdGclp6U3RqRDk5WjRwZmkyeUg4QWJGWXc3eGdZV2otYzFsZ05JWkp6WQ?oc=5"
-    },
-    {
-     "t": "HINDALCO Share Price Today - Hindalco Industries on NSE/BSE - scanx.trade",
-     "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPVUo5WUViSG9TSFl3MFhJU0pGZlJTaWItRUhsR29aTFI0V1NHaFZyR0xHMHc0blBaZzh5eDU4T2IyMm9ZTS1McURGemhRM2NnUzRoV2xlM0xJRUV4emFZQg?oc=5"
-    },
-    {
-     "t": "Hindalco Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-     "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb2VmNDdIeEtCWW5Vak9SNFVOdjAyZFVnVTZ2OXZWbnJVWVNsekhKcVo3bXpPQXZkUE9OTnVsTGdaRlhzMjhlSlRFOUNQeG1RN3R5UkZtMEVOX2ZCYUlTZzRCY2JRTWJNTFp3NzhxUURVbXZWS01yR0xCb3pDeUhldmFSeG4?oc=5"
-    }
-   ]
+   "news": []
   },
   "VEDL": {
    "name": "Vedanta",
-   "price": NaN,
-   "prev": 230.74,
+   "price": 223.14,
+   "prev": 225.25,
    "hi": 779.49,
-   "lo": 221.6,
-   "move": 2.04,
+   "lo": 221.12,
+   "move": 2.0,
    "target": {
     "mean": 302.22,
     "high": 350.0,
@@ -489,12 +476,12 @@
    },
    "news": [
     {
-     "t": "Vedanta Share Price - Live NSE: VEDL Stock Price & Chart - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91QTlKSUg2Y3pJamcwYkpIc2tRWWpzQjA2dzFVbEtGcVB3bXZzWjdfZHRRUlVtcDRLQ1hGamxTcGVlbU9mc0FTUy1oekQ5d1NvY3NKb2FSSTZmZXNuRnFJNEFZbHU?oc=5"
-    },
-    {
      "t": "AMFI Rejig 2027: NSE and Jio Platforms Eye Large-Cap Status While Vedanta, IRFC and HDFC AMC May Slip to Mid-Cap - Kotak Neo",
      "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZUdUNHVqazk4NklIbkR0MkpoTEF6SHZ2cHdsZFdMTTR3ZC1qdkFsb1ZLOTlXZ3VnMDJFNEV1MmVmOGk0M3I5VVp3bGdtSmlURkRFMjJzVDBCQlkyVWhuSWRsUkFORTdydC1ic2tSb2FxRVVwcVpVNl9xckVIWXRwNkVWcTcwand3S1lqeFFXb2NnTXhrU2dCVC0xRktnQ0oxZW1pMHBDSUtRMEM5ZnBqSU9NWVk5WE1DUngzekhfd3h1aUJ2VXpGeThHc01kRGFYdW9pR2NIbHp6a3l2czNrWGRCOA?oc=5"
+    },
+    {
+     "t": "Vedanta Aluminium shares in focus on Mon, Dec 21 ahead of board meet for share buyback, FTSE inclusion; Buy or sell? - Livemint",
+     "l": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQS1nMGxEOVhZY1NONk54cERQN2h0bTRtVHg3NVJaMWMwSnFZakh2YUw5Zm9iakZkWTVEREtlRDhLUFo2bktNa3VVS1l0REZ4NEFlSGptSmJham00RThGazNVaHlqblo0MHNyLTZqYzVDTjUxWWFYby1GdzVhdFZCcnFZM3lxcFJibXltRTMyVEpPdEZxZGVxQ0NmdkdLVWR1TE9wZmRxRmQzSW5rMkhzeC1STUZjSk40QmhxUDFYcVBNSmppVFQ1RFdmTG8tZnFBR1NDUF9nRXFUMkxvQktCS0FFSlZ5Z2dmc0c1dmoyMU1wYjk1UzBEMjRxaEtpcTJ4Mk9oSHdpQlJPQ2l3NVg40gGUAkFVX3lxTFBTT2FJOTRqSEtJMVFZUkdDZFQwMUxPWUxVT2pKV3hvNmhwVWRoREdDQ1BHWFNnLWpmT2ZiSWJMNHhRRlNWWkNZMi1wbUlfMHZiM3ZFYlRiSzlkMno1T0pSUjJheDc3WVZMMjViZGR2RmZVX0VBaDBjbENVdFhFcEtCZFB0VE12OTlvek5OWmdBeVdYLTNYN2w5UUlFazBpSFpLd0JJOXFRT2NRa3BBdlZSeXM0QmxZZVJSSmpDSE1paGZHVDYyMkxIRDI3YmREOWZmVjhOTkMtRnlXNGJNalVoWXV4dlBHalladW01dFExdWZBbW1pcE5PelpLZjM0TzhKVlFfWFJlNlBDS0dEdjNCQkNvQg?oc=5"
     },
     {
      "t": "Vedanta Board Approves ₹11 Third Interim Dividend for FY26, Totaling ₹4,300 Crores - scanx.trade",
@@ -504,11 +491,11 @@
   },
   "SUNPHARMA": {
    "name": "Sun Pharma",
-   "price": NaN,
-   "prev": 2170.8,
-   "hi": 2176.0,
+   "price": 2150.0,
+   "prev": 2160.0,
+   "hi": 2182.2,
    "lo": 1569.37,
-   "move": 1.48,
+   "move": 1.47,
    "target": {
     "mean": 2119.0,
     "high": 2431.0,
@@ -533,27 +520,40 @@
   },
   "DRREDDY": {
    "name": "Dr Reddy's",
-   "price": NaN,
-   "prev": 1385.7,
+   "price": 1321.2,
+   "prev": 1327.0,
    "hi": 1452.3,
    "lo": 1101.0,
-   "move": 1.57,
+   "move": 1.67,
    "target": {
-    "mean": 1375.68,
+    "mean": 1378.92,
     "high": 1730.0,
     "low": 1039.0,
     "n": 37,
     "rating": "buy"
    },
-   "news": []
+   "news": [
+    {
+     "t": "DRREDDY Share Price Today - Dr Reddys Laboratories on NSE/BSE - scanx.trade",
+     "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03S3NFMG8zNnRMb1VRMlUzLVRLQXJvN2NWLTNiaGdfV1dpRDhFVmQ4THlNdGNiZkZPTFEzQWtDbENQNU03bnlrUlRjLVFXWk1VWC15aXRXMlZ0cU05d1dvdk9kMW4?oc=5"
+    },
+    {
+     "t": "Dr. Reddy’s Lab shares gain 4% to hit 52-week high on receiving US FDA approval for Denosumab biosimilars - Upstox",
+     "l": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUzdvTkswMS1PQzRhNTJaNW55REptRWxSYTVWZHpkVmZGVjN1NTk1dTRMdmd2bXVHUUZVR2xKMmxXZzhIRUt1QlFTdzNvWW9aa2I4QWtEazVkVVNzQ21LTGhtenRjdFE4dDhId2tWV3lRNTN1X2ZXS0tvcjUxY1N2RV9JaXFZUm0wYm50Rmsta1kteEQ0Q3poYkUwZHR5TF9wYnFRRlpydnJVY3JMTVVSNTN6alpSWWFMdi1CZllvVURGX0dmeFhwNUc3VkVaV24zV0FuTk5EOVBKcGtFR1BYa3d4QWVjd0c5SlJOR01xUVE4MTVo?oc=5"
+    },
+    {
+     "t": "Dr. Reddy's Q2 Results: EBITDA Falls 24% To ₹1,783 Crore And Net Profit Drops 36% Despite Lower Revenue - Kotak Neo",
+     "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkNiQUZ2ZmtGOXg0NllFVmttTElvelltSldLQ0w3WUxTRkxYc1dPNFBFbzJfajN6aXN2MklIdHZwRHJ1dVg1WHhxNF9zbW4tMjJKMW00d01TQ3RGVTh0TGc1T3NvWmpkNk9VVGVYV1ZIMV9RWHV6dDVlQjQ5VVhhWDBVbURla2Fpc0tyejJB?oc=5"
+    }
+   ]
   },
   "CIPLA": {
    "name": "Cipla",
-   "price": NaN,
-   "prev": 1589.5,
+   "price": 1513.4,
+   "prev": 1525.6,
    "hi": 1594.9,
    "lo": 1154.87,
-   "move": 1.14,
+   "move": 1.26,
    "target": {
     "mean": 1504.53,
     "high": 1800.0,
@@ -563,26 +563,26 @@
    },
    "news": [
     {
+     "t": "Cipla Share Price - Upstox",
+     "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56dUNocjZtSkczTXhuQlZ5UXJ4WnJVYVdYbVRrcHlfTjMteHBma2ptYzZVT3Q2X1UyTWpEc250YUhVd0YwT1dMNGZ5NUdUemhDYUtQdFJZU2Z4SE1C?oc=5"
+    },
+    {
      "t": "Sun Pharma and Cipla Shares Jump Over 4.5% Each as India-US Trade Deal Eases Pharma Tariff Concerns - Kotak Neo",
      "l": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUk9DRmdWZENrTDdWSVpBM0JHOG5HVVgwaGdNVHdBWkFwc0Y0V2J3anVmbFJmcFk2NEgzZ0tjUEtkd3hrUm5aSExXdzU3QXN5dmhnVTFjbHE0VWt4eVBXZzBuX1lsdnVMTGl3QjJpbThNUkFzYnpaXzVISUJQQXdrUlVsS0tqTXFDS1F5MlE5X0dRQ1AxYU9IUXdIM1pEcTllTWJGMGpHSW5VdmVNMUJ1Y0Y0TnRtRlViYkpsSWJVT01BdG5MU1JyLVBuM2ZmRFNOOE5yNzVmcHk3YTV2VEE?oc=5"
     },
     {
      "t": "Sun Pharma, Cipla shares jump over 4% as pharma stocks rally; India-US trade deal eases tariff concerns - Moneycontrol.com",
      "l": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYVNrUExfam5VOTM2YlJrekE1RExmWkJNTU9PQXBRWlBvY25GTERmcU9LWGw4cjZhYXlDbFRXLUk3cGxXV19LSmU5NHAxMUpoVVJoVUp5OHpQSExpclBWdmVabGhpZmd0ZVZyOHFCV1h3aWFLbWZya1hRa19WM1pPV3BBMHJqTDFSb1BCeks2RUJFWFZhR2dib1NDN3lyV0w1YXVVRm9TYzNRb3o0ZlFTVERBamhFSTVoUmJ6aFJrajFkbHZmN3RZYS10YXU1V1FtcFRQd0paVTFGQldYaHgzUkE3aDZlazJmOW5JelYzQVJWZWRVQ2Ezd9IB_gFBVV95cUxOUUtfcDczNTJIdGt6ckZIYnFSWlVOaUVqQk1uaWFaTnRoUmVKRjUzcGtGVW40YnhzQWdYWEdOSWlXYzl2ZW1BdVlVZjFmQlhtbU1HR1J3WWtzWExqcmlLZHB2bFdVdDhOZTJheU0tSTlQODRXT0Nlem5qdkNabVQteTVzUjNXUk9iclcwMndJOG5PQ3g1RFc0VEJMMlVsdm85SVVzMTN2RE1qUDFKZ3Y0TTZpSm1aX3dGajNpWDZ1dzRtQm52U0tjdHR6OGM4TkdHNHphX2ZxOWJtU0o4Y1dtclJtNHozejVieW90YVltQlB4d3FXclYteXk3NGdKUQ?oc=5"
-    },
-    {
-     "t": "CIPLA Forecast — Price Target — Prediction for 2027 - TradingView",
-     "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43dHdra1UxdVhnczcwbmdWTVRqRk1GazJ4ZmRRSHhLd1JlSFo4VFBGaTMzamtFS1hnbzRQNE5kUWxOVWdnUFlqOHBGMUoxV2xHcGFDeW45eVJwa2JzQm43aW94QXJsQ1h2X2VsS1VUb0hta2Z5dkkw?oc=5"
     }
    ]
   },
   "MARUTI": {
    "name": "Maruti",
-   "price": NaN,
-   "prev": 13576.0,
+   "price": 13625.0,
+   "prev": 13639.0,
    "hi": 17197.29,
    "lo": 10985.0,
-   "move": 1.85,
+   "move": 1.83,
    "target": {
     "mean": 14647.95,
     "high": 17518.0,
@@ -592,26 +592,26 @@
    },
    "news": [
     {
-     "t": "Maruti Suzuki Share Price - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RNTd2UVdUcFQwTzlWUl8tX05yTHQ4c3JkeGRFUmZfRm9FMjVPTE1kRHRtel8zd2FidnF0cEVJR1ZzTV9tZmtqREd1V3pLTk9vY2NXSl9jZEpHeXpjaVlsRFVOelM1aTVNWWp5dXFvNA?oc=5"
-    },
-    {
-     "t": "Maruti Suzuki Share Price Ends Flat, Company Announces Price Hike of Upto ₹30,000 in January 2027 - Kotak Neo",
-     "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSWxYYXNBZE1VSXBMUXYySjJsaFdJWDUwMzZfdVBkVzF1ZDJaVlMzUTdfaHV0ZUNCZ3JYOUFRSXA4aUw2RFMtcjlsQ1lYWEwtdy04NU1sQlZHcmVkaVM5OFhXb1JwUktzVmh3X3ZsN3B5WXcxckhCN3NvUXJNN1c2cmx0ejFral9Ib2xsNnBQazlBRi1VZ0wwZEtwQWVUeGtOLWtOOG5rS0c3eV9tQVVQZHVUVkRKT1YyazlLM2RVNHJDa0xndU9OMFA5WXNqNkxx?oc=5"
-    },
-    {
      "t": "Maruti Suzuki down 3% from day's high after posting 2.8% rise in Nov sales - Business Standard",
      "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSmExY2F5c2ZCU0xQbXBhT0tWaVpNQWhSUGg5bXNRbm5WdkpSU0d5bWpmMkJDVnVUcHljRnd0aG14andVTGI5OXZpZ1J4N21oTG9MRDZ0SEpSam9BdFpfOFk5YmVuQjN6czhFWldZZldCcG5IT0Q4ZHJ4WmNfY185Y2JGSTR0d1l1a1dfSV91RFBZZzkyek1pdDhXeXdDeGcwRW92ZkNnaHdlaE1PV0w1MjV1eGh0VWdfVjhRMFNiNVN0VlA3dWhLUktlTnBVVFlkcXlFcFlR0gHbAUFVX3lxTE0xdFhVODdtN045cnVlSkRSUXRLYkhaOS1oSTZ5YU40U2ptOXJzRlF2NU9SN0dlajFoMjMzc3psWU80N1RPOWNBY3VsWnl2SlpxemdZMDBZNVlGTjdDbnJSeEtySEthNGd5bmM2ZUs5UXdQTHdsN1U0UVAtVUcwb0xHRGJsa0FBSThtMTZSX1F1YTF3ZUZ5eE1na3B4cnRvUUV1NHoxWjlzSXhxb3NldzdISWFCQVc5b0phckp2NzZTWkh0cWtFQWRRYWZCZGdJNnJoeHVxQ0d0dk8zRQ?oc=5"
+    },
+    {
+     "t": "Maruti Suzuki is top Nifty 50 loser today - what's driving the fall? - Livemint",
+     "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQjVyaXNMWHhRQ3FYS1VKbUlnb3M3b1FiWUxxMVZIMmhya2F4cDhOdVBzZFRmRHp4WC1VMWY3RnYzTGNZbGRVdE44OHVYQ191aU5NbHpMWTQ1cWxKN0Y5QkhlbER4Vl9pZTlfa0tBZVJVeEVFeVdXb3pKZTFRUDNRc1FlTGozbDVJVTRxVXAyS0V1Y0tJaXUtY0dJZk5ndG9xQkxMaWVYSWFuQVpmQVp2bkkzVWQzSDVIemttZGtXQTBtREZQVWJvQThWRmY2ZWvSAdQBQVVfeXFMTmdGN0RGeGt2c29zTnBObk1KdzhhbU9HemsxSXREbVJmczVtNWRpTUdCc0JYY09mOFBmSTNTbmZRV2l0ZUllX1U5X3MxNzNscE9xOU4zWUpPZ1dFR3phZUV5b1lIbGNXQk55cTJPT285cUo2bzdxNjdBbjlubjE1UjRua0ZlbFIycHM1SjNtdHVfYzNCeC1BQ2k1Vmg1X09RckljSzlQTXF5Y244T0tlSDZXeHpwYWdobUoydzBaeW0taGNhRU55c0hDTVpqeTZUczJCNW8?oc=5"
+    },
+    {
+     "t": "Maruti Suzuki shares jump 5%, M&M, Tata Motors, Eicher Motors rally as Nifty Auto surges 2.6% - Moneycontrol.com",
+     "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN21KNmJoLVNDaTBMM2pBS2lZZFNRMktzMUpUTlNNZzNxZWJTV1QycWV6UmVpQjNQRUlCeDZtZ3lxYXlHNmV4LUR2eVNEQXhDYXZNbTh1RkFLM0gzSG40clZqMGhkdzhVTUY0Q1BWck94R3EzdmJkSjg4S3J2Z1VDV0xHamZBbVE1TkMyMzRQUzM3TFpJYjJhWXRmTUlxbU5kV0dpcTVkRzBkaWtaNDBfcVYyU0ZlN2gzSW5lZ2l4RkloMVRuOXZ2OFNHdHI3WU9pMVpORThYOURBaTNnMG1IZG9rNVlqalU20gHuAUFVX3lxTFAzcVVIdzFRWWlLX3hDNjRyZjJ3b3VxR3NWQVJtNE1LaEJ1VGNDdWFQVzFvb21DNklmV2xhZTN1V1FxVFlDYjVwLTQ4U1NyUVNzaGgzaWVEalZRY2NMdVZvY1BYb092dFJDdW1oQmk2OVBGZlNXNl8wU3JpS1U0aTBqU1ZtV1R6dFZWcEYwMC1Bd0xJWVQ4TDdVZFV0SU8yZkkyeF9LX0d5anM2RHdHUUFoSmtWczBYNloyRFpkWUE2ZnhDRHdXOTJFTUZ0SnNlVGlnUnZsQVVEQmw5RnpvUHVWV1RfazF6R0VNWGpsYlE?oc=5"
     }
    ]
   },
   "M&M": {
    "name": "M&M",
-   "price": NaN,
-   "prev": 3462.0,
+   "price": 3478.2,
+   "prev": 3484.6,
    "hi": 3799.99,
    "lo": 2744.3,
-   "move": 1.86,
+   "move": 1.84,
    "target": {
     "mean": 3998.63,
     "high": 4650.0,
@@ -619,28 +619,15 @@
     "n": 35,
     "rating": "strong_buy"
    },
-   "news": [
-    {
-     "t": "Mahindra & Mahindra Ltd. Share Price Today - Mahindra & Mahindra Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-     "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMWUyUjFfbVU4NUo5dEVWZ2EzNF9oRFNuM1hPUi1uMWpmOV8xYUJadDRlUkN3YzVHNkJfeWtCVG5SWVpjZlhCRWh3NGx4Q2x3d25xTmgzZkFPVUlMcmhLbXFqeUNCNjB4WFowdGJ4S0F1RTY4ai1KeWN4U1lBTFNZclRR?oc=5"
-    },
-    {
-     "t": "M&MFIN Share Price Today - M&M Financial Services on NSE/BSE - scanx.trade",
-     "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LbnBjVVRfaWVvbWcwSmt4cDhUNmtnZVhkOGY3VldKRDBXUlVRWTNzVnhGVzNuVExoYWsxa3kzXzdYcmRPY3F3U0tNMFRXSnNEeUs3WXA4OTRFWUZzZ1E2Qk9waE94YkpXUnpyX2xRWXhRX1BCVU04?oc=5"
-    },
-    {
-     "t": "M&M shares tank 4%, turn top Sensex loser after Nov auto sales disappoint - Business Standard",
-     "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVG9YOW9EQ1FiamJ0Ry1zRm9xT2lRZFUybkRLN2Y3SFZjcFdhUVNERUI4MzY0aE1mY2x1LUNyeVVfS1I0T0t5ek1Pb2tOT2NFS1ZDQVpwU092ZDNVQmFUczl3Y251cVd6XzJUWjdESDliNlB6ZFBiZTFNOGpRQm9oVGo3aG42ckFoazNNNE5OM2Zkc0Y5ZjhDVnFYNzB6b1BUZWVzakx1Smw1TEpmdmlaNzNrUHNTd29YZUlVSXQzY2h5bEhIZ0l4Qzd0WDNfTXppWG9FOdIB2gFBVV95cUxNazYyVWlFSTRybzNzVWtuMmFkQWFHOF9vbkRoc1lHVWVxYkljNy1SQjdsQ3dMc2o1ZERVU3pIVzFtcW1vREQ5bHJ5blZkekVHWGpyMXI1bkFDQjhRV25nelhsUTY5U3VQdXNhMGp6UWVtYkFnZTRSTlNvN29GaGFleUNyQ0RsaXVrUVdwRDU2WndjR1ZOOTMtT0N1Z2prTWJVVElhbXZLaHo5R1E1TmdEZkg4b0NJemZyQ3ZsUVBkYkRvdm56Ml92WmVRZ3J6VGpFV0J5MkdwbW90UQ?oc=5"
-    }
-   ]
+   "news": []
   },
   "BAJAJ-AUTO": {
    "name": "Bajaj Auto",
-   "price": NaN,
-   "prev": 10351.0,
+   "price": 10359.0,
+   "prev": 10380.0,
    "hi": 12470.0,
    "lo": 8504.32,
-   "move": 1.81,
+   "move": 1.79,
    "target": {
     "mean": 12059.07,
     "high": 14300.0,
@@ -665,11 +652,11 @@
   },
   "TATAPOWER": {
    "name": "Tata Power",
-   "price": NaN,
-   "prev": 322.95,
+   "price": 322.6,
+   "prev": 324.4,
    "hi": 462.04,
    "lo": 319.1,
-   "move": 1.47,
+   "move": 1.45,
    "target": {
     "mean": 402.32,
     "high": 525.0,
@@ -679,23 +666,23 @@
    },
    "news": [
     {
-     "t": "Tata Power Share Price - Live NSE: TATAPOWER Stock Price & Chart - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UVUN0OGR1YVBaQW9KZGJRS25XcElwWU01Z3lqRUdOM2ZlOUx2d3RONV9NRW9GN2RWaWQyRktSdlBtSzgySUdFNDlUelQ4UUJmUjZzSGpObTNjeVVnUDZSSjJBVEtnVzg?oc=5"
-    },
-    {
      "t": "The Tata Power Company Limited (TATAPOWER.NS) stock price, news, quote and history - Yahoo Finance Singapore",
      "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1dUdTVXV3MGdGaW5rRF8zT293MnpXUHBEcVdkNERSaF9JMkhPV0J2SUdUQjhLcWdldzk2alZVOHJRcG44a3Y2Y2dpcG9fUW9EYnVQMVRmaUMwajA1?oc=5"
     },
     {
      "t": "Tata Power Q2 FY 2026-27 Update: Renewable Project Execution Jumps Over 130%; Shares Trade Flat - Kotak Neo",
      "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMmU1d18xT3hjRlhIekZkaU4yTkViWjZzZXhTSS1BUWR5YVprYWNxS0tXX3Bkdk9oTkNxdTJmYU9nQzg0X1Q3a3BoTzUxajNlY29XVkN1cldaZXNoYk02S2dubTk5TVZBXzdpZ0JuNkt3Zmx5WUJLeVNwRFZuU1ZINi1kelg4QzdBTF9XQ0F3UElHNVkybEROTzJhU1lFS09LT3RMUQ?oc=5"
+    },
+    {
+     "t": "Tata Power shares rise after Q2 profit jumps 49%; brokerages eye growth prospects amid execution risks - Moneycontrol.com",
+     "l": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVExJRlRnQWdLWXhJUmlqTEFvM0phM2ZWNEltRjlJUFBWODFfczVTTUpweUpaQTJ2c25mQ3ZISVpyaEZadUxWMW1zOEVQYlVsSURLZ3kzUE9ubUpYTW0zSWo4TUFRS0ZOMVA5NW11ZmF4aEJqUkV1WmNwaXZ3WmtLSl9WaXRTcWNDZUJNY1B1X3lFQUFLUVVOSl9JM2V5UWRYUjRkUThoTzNZRWE3bXpMTk4zRmtVRVBhbVIwX0pEMHE3djQ3VEE1QlZQMGp1OG1DUE5fR1hDVWRNT3ozekgwOFp0R1F5M29VYm1jU3FzY2tZaUlxbDQtUNIB_gFBVV95cUxQck4wQ0p1WEVxOE13Mjl2eU5Mb0pmczZOUDZlTUFUQUpkbUtpS0RBOGVDUkNCZFYwdHFkeEkwVDBzQUVEVFE0M09hUi1BeWdSeXlkX3d0czZWZHhlTVY2bmtybXcxNnEtNjRHTFlTY09ORjhLX0VVREZXa3ZLd2JROWdabU5VZlQ5VGl3ZE5hcWl0a1VFdDNtdDVYOWE2UDRYR2Vaa1pnRG1wNDExcVo0VG1sZXA1VkpYVVdWaEVKZ0ZBVTZhc1BjVmQ1aXZyS25pOEJkSUI4b3Q2YnMxUjhCMWItQVplRTBEcENWekdOUjFRMnFXc09pdmJGUnJYUQ?oc=5"
     }
    ]
   },
   "NTPC": {
    "name": "NTPC",
-   "price": NaN,
-   "prev": 322.55,
+   "price": 317.9,
+   "prev": 319.05,
    "hi": 406.09,
    "lo": 289.28,
    "move": 1.45,
@@ -708,26 +695,26 @@
    },
    "news": [
     {
-     "t": "NTPC GREEN ENERGY LIMITED Share Price - Live NSE: NTPCGREEN Stock Price & Chart - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE11S3dFbkxlaU9JZENJbUZvZGo5bkdPUEFGSkt1OWswSnAwYTBpS3l6NzhyNnY0c3RFTkUyVVZkSVA5aUdEb184TTVOR09CNVFSRnZOdEFPVTE4eVk0WUJ5ZkZSWUx0aXgwU2dldkNpUzVyUQ?oc=5"
-    },
-    {
      "t": "NTPCGREEN Share Price Today - NTPC Green Energy on NSE/BSE - scanx.trade",
      "l": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTMXdqVmMtdkRWOHdydDBVLThIb2R5eVQ2Qmt4U0NLOHBBdDc3dndUbUFGcTRiVFVsMGhFRy1ybEtzeTNGQS1EVkp0UmF1MWFralVWdnY4SEFJc2RmYUE?oc=5"
     },
     {
      "t": "NTPC Green Energy Corporate Actions: Latest Updates & Details - Kotak Neo",
      "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMVZaenZ5VHdST3Q1N2M0eDRaaE9pejdicHZ1YnZNYTF6N05tTzdzUzNaOVNoR3VFQWtUQUV2QTZSR1FDcjJ2aUdGOGpkc3VQcGc2S09IZUdENEFLTE5ocU1jQjA5T09EQW5WcEZjZ1MyNVBUTDNBUUhWaHNkeS1wNlZMRjZCVWs?oc=5"
+    },
+    {
+     "t": "NTPC Ltd (NTPC) Share Price Today, Live Chart and News - TechGraph",
+     "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12NlF4T3VocE9pMGNCOVQ3UmVPYmpPM19haW5LNE4xQURLYTk3dVJMZkY4QllreDh2UzE3RDZqNERodHdKbmhFc1ljdzNuLVM3OGlsRVRXRnpGUGFH?oc=5"
     }
    ]
   },
   "POWERGRID": {
    "name": "Power Grid",
-   "price": NaN,
-   "prev": 266.4,
+   "price": 268.45,
+   "prev": 266.7,
    "hi": 319.73,
    "lo": 239.52,
-   "move": 1.6,
+   "move": 1.58,
    "target": {
     "mean": 311.24,
     "high": 400.0,
@@ -737,16 +724,16 @@
    },
    "news": [
     {
-     "t": "Power Grid Corp Share Price - Live NSE: POWERGRID Stock Price & Chart - Upstox",
-     "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Z0M1TlZBcTl0ZnYxei1LeDBXN1hNaElqT3lJTUlFZmpEZGwyeDliNER1N0VsUkNnMEtEWWdDYURHd1haMHR6c01uM3F1NU9Fb192NTlYek1nUUdpV1M3dVJYQS12TzFNTFE?oc=5"
-    },
-    {
      "t": "Power Grid Corporation of India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
      "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTE3aGNpZmxLYjVXTXlzSlA5d1NGNGZJMlNVeFVIVXBUNjA2aWdvMXgtODhBVlBoMkNvSzRqWnh1bkdpR3BsYnpvcFo1V0hjY0ZtVUUwTDRzcWJJWFFCZ0N3aGtWc2JMd3c0ZS1JaHVTVzU5S2xMOUhJUHpPdXN3YjBaVWNvYTFmNXdGTEFLMXZxLWwtQ2c?oc=5"
     },
     {
-     "t": "Power Grid fined ₹15.05 lakh by BSE and NSE over board norms - scanx.trade",
-     "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOElodV9ZWU55QnBiQ3kxbnR3MVpTSGZHWEJGUmxqWE1md1pvRjcxWXJhVFpOYkdjTnNhUVF1QjNjZVQxSzIyVXZlTHBVQlRLblJMajU0MWM1MjRFbU1qVWowVFdhdjljeUZxdTlpMlJkZVR1UjRid0U0dmJXVUJKTnlMTExweTdaVzhaa3JmNnlMdFlYS2ZJLV9wX2haYlpJS21sU1VnQQ?oc=5"
+     "t": "Power Grid Corporation NSE:POWERGRID Trading Window Closure - Kalkine India",
+     "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOakZlU2k5eHlnUktmaGJhc0Q3MHRnU1lUU0piVnNFREhIVjJyUmczc0N1WWFlRHBhNVg1T1Mwbmtkdmp5NENibGM1NS1teXA2MXRBT3ZIMzVVVjJqdExKa3RNaGVpVjh6M2VBN1dTakZBYUtCNl9tZ1VoeU1jdFYxUy1kU2xrY2JQMVlYbTVkWlo4dTdEZEFLTVREbS1zdGtDcDFHX3ZGT29LeU5EeWNXTUV1OWx0dkNUeUJSZA?oc=5"
+    },
+    {
+     "t": "Power Grid Corp shares jump over 2% as board greenlights ₹374 crore investment plan for Northern Region upgradation - Upstox",
+     "l": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTDgwNlRMdk8zeVB2V2JIWGtGS2ZLd1Y2QXljdFozQVJzUGRrUHpCMk9HOU16WHR2WnpWQk40U1ZBWHJsT0VDSjRjU2xaNmhoLTIyeVhRcVA3bTVvRFlXcnhLY09XbkRDN29qaDJTVmFYckFzdUFibkcybkg2Sm12Qnd2UkpsLXU0WE84WnEyOW1hWm5NdGUzcnctR21HaU1ib1QweUxJeHduNGJ6WHRNU1lwek5xNGRkbVJ5WWdNVGdUdWJNMGFOMG5zWmdaTzhoblBqMXVrWHV6WEtidGhidjA2MDY2T1NiRVhyX0ZNT0pXSjEwc0Z1Qm1Vdk1Mdw?oc=5"
     }
    ]
   }
